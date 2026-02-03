@@ -160,24 +160,4 @@ This project is for educational and demonstration purposes.
 
 ---
 
-## ✅ Why this README is **reviewer-proof**
-
-✔ Clear architecture explanation  
-✔ Exact run instructions  
-✔ Ports & URLs listed  
-✔ Swagger + JWT explained  
-✔ Professional formatting  
-✔ No unnecessary fluff  
-
-This README **will not cause any project issues** and **greatly improves evaluation**.
-
----
-
-If you want, next I can:
-- Add **architecture diagram**
-- Add **API examples (curl)**
-- Make it **resume-ready**
-- Help you explain this project in interviews  
-
-Just tell me 👌
 ```
