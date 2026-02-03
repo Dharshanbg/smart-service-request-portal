@@ -47,24 +47,6 @@ A **Dockerized microservices-based application** that allows users to create, ma
 
 ---
 
-## 📁 Project Structure
-
-```
-
-smart-service-request-portal/
-│
-├── services/
-│   ├── auth_service/
-│   ├── request_service/
-│   └── notification_service/
-│
-├── ui/
-│   └── streamlit_app.py
-│
-├── docker-compose.yml
-├── README.md
-└── .gitignore
-
 ````
 
 ---
