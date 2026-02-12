@@ -14,9 +14,6 @@ Open -> In Progress -> Resolved.
 docker compose up --build
 
 Nice start 👍
-I’ll give you a **reviewer-proof, clean, professional README** that you can **directly replace** your current one with.
-This is exactly the level reviewers expect.
-
 ---
 
 ## ✅ Final README.md (Copy–Paste This)
